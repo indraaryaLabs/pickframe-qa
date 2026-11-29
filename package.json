@@ -22,14 +22,14 @@
     "verify": "npm run typecheck && npm run lint && npm run format:check"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "eslint": "^10.15.0",
     "eslint-plugin-playwright": "^2.12.2",
     "prettier": "^3.10.1",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.74.0"
   }
 }
